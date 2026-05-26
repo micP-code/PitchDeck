@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Slides</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="bar">
+    <div class="title">Slides</div>
+    <div class="controls">
+      <button id="prev" aria-label="Previous page">←</button>
+      <span class="counter">
+        <span id="page-num">1</span> / <span id="page-count">–</span>
+      </span>
+      <button id="next" aria-label="Next page">→</button>
+      <span class="divider"></span>
+      <button id="zoom-out" aria-label="Zoom out">−</button>
+      <button id="zoom-in" aria-label="Zoom in">+</button>
+      <span class="divider"></span>
+      <a id="download" href="slides.pdf" download>Download</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="canvas-wrap">
+      <canvas id="pdf-canvas"></canvas>
+    </div>
+  </main>
+
+  <!-- PDF.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.7.76/pdf.min.mjs" type="module"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
